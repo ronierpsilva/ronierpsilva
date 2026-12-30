@@ -54,10 +54,19 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu�
 </table>
 </div>
 
+<div align="right">
+<img src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2Fronierpsilva&s=15&c=808080&bg=00000000&no=2&ff=digii&tb=&ta=-Visitantes" alt="visits">
+</div>
 
-<!--<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake-dark.svg">
-  <img alt="Animação da cobrinha dos commits" src="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake.svg">
+
+
+  <picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake-dark.svg">
+  <img
+    alt="Animação da cobrinha dos commits"
+    src="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake.svg">
 </picture>
--->
+
 
