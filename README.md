@@ -26,6 +26,11 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu√
   <a href="https://www.linkedin.com/in/ronierpsilva/"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
   <a href="https://github.com/ronierpsilva"><img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+
+ &nbsp;
+  <a href="https://www.instagram.com/roniersilva_"><img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white" alt="Instagran"/></a>
+
+  
 </p>
 </div>
 
@@ -54,9 +59,6 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu√
 </table>
 </div>
 
-<div align="right">
-<img src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2Fronierpsilva&s=15&c=808080&bg=00000000&no=2&ff=digii&tb=&ta=-Visitantes" alt="visits">
-</div>
 
 
 
@@ -70,3 +72,6 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu√
 </picture>
 
 
+<div align="right">
+<img src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2Fronierpsilva&s=15&c=808080&bg=00000000&no=2&ff=digii&tb=&ta=-Visitantes" alt="visits">
+</div>
