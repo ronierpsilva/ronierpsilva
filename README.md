@@ -54,8 +54,6 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu�
 </table>
 </div>
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-contribution-grid-snake.svg">
-</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake-dark.svg">
+  <img alt="Animação da cobrinha dos commits" src="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake.svg">
