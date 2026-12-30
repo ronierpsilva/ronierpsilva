@@ -55,8 +55,9 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu�
 </div>
 
 
-<picture>
+<!--<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake-dark.svg">
   <img alt="Animação da cobrinha dos commits" src="https://raw.githubusercontent.com/ronierpsilva/ronierpsilva/output/github-snake.svg">
 </picture>
+-->
 
