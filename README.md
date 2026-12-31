@@ -24,13 +24,10 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu√
   <a href="mailto:reinor.silva@gmail.com"><img src="https://img.shields.io/badge/E--mail-30363D?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/ronierpsilva/"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  &nbsp;
-  <a href="https://github.com/ronierpsilva"><img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-
  &nbsp;
-  <a href="https://www.instagram.com/roniersilva_"><img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white" alt="Instagran"/></a>
+  <a href="https://www.instagram.com/roniersilva_"><img src="https://img.shields.io/badge/Instagran-30363D?style=flat-square&logo=Instagran&logoColor=white" alt="Instagran"/></a>
 
-  
+   	
 </p>
 </div>
 
