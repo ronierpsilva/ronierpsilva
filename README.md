@@ -4,12 +4,12 @@
 
 ### 👨‍💻 Sobre 
 
-## Oi, eu sou Ronier
+## Oi, sou Ronier
 
 **Professor de Ciências e Biologia**
 
 Formado em Ciências Biológicas pela UFCG - CFP, com interesse em jogos e aplicações web que ajudem professores a simplificar tarefas do dia a dia desde necessidades burocráticas a pedagógicas.
-Atualmente, estou explorando ideias para transformar essas necessidades em soluções práticas, acessíveis e simples com vibe code.
+Atualmente, estou explorando ideias para transformar essas necessidades em soluções práticas simples e acessíveis a todos por meio de Vibe coding.
 </div>
 
 
