@@ -1,4 +1,4 @@
-<img src="[imagens/logo.png](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=true&text=Desenvolvimento+Web&textBg=false&fontSize=70&fontAlign=49&fontAlignY=39&rotate=0&strokeWidth=0&desc=Solu%C3%A7%C3%B5es+feito+com+IA++para+professores&descSize=20&descAlign=50&descAlignY=54)">
+<img src="[[imagens/logo.png](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=true&text=Desenvolvimento+Web&textBg=false&fontSize=70&fontAlign=49&fontAlignY=39&rotate=0&strokeWidth=0&desc=Solu%C3%A7%C3%B5es+feito+com+IA++para+professores&descSize=20&descAlign=50&descAlignY=54)](https://capsule-render.vercel.app/api?type=waving&height=300&section=header&reversal=true&text=Desenvolvimento+Web&textBg=false&fontSize=70&fontAlign=49&fontAlignY=39&rotate=0&strokeWidth=0&desc=Solu%C3%A7%C3%B5es+feito+com+IA++para+professores&descSize=20&descAlign=50&descAlignY=54)">
 
 <div align="center">
 
