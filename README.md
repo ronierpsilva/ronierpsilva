@@ -1,4 +1,4 @@
-<img src="[[imagens/logo.png](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=true&text=Desenvolvimento+Web&textBg=false&fontSize=70&fontAlign=49&fontAlignY=39&rotate=0&strokeWidth=0&desc=Solu%C3%A7%C3%B5es+feito+com+IA++para+professores&descSize=20&descAlign=50&descAlignY=54)](https://capsule-render.vercel.app/api?type=waving&height=300&section=header&reversal=true&text=Desenvolvimento+Web&textBg=false&fontSize=70&fontAlign=49&fontAlignY=39&rotate=0&strokeWidth=0&desc=Solu%C3%A7%C3%B5es+feito+com+IA++para+professores&descSize=20&descAlign=50&descAlignY=54)">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&section=header&reversal=false&text=Desenvolvimento+web&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=solu%C3%A7%C3%B5es+feita+com+IA+para++professores.&descSize=20&descAlign=50&descAlignY=64">
 
 <div align="center">
 
@@ -27,7 +27,7 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu√
   &nbsp;
   <a href="https://www.linkedin.com/in/ronierpsilva/"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
  &nbsp;
-  <a href="https://www.instagram.com/roniersilva_"><img src="https://img.shields.io/badge/Instagran-30363D?style=flat-square&logo=Instagran&logoColor=white" alt="Instagran"/></a>
+  <a href="https://www.instagram.com/roniersilva_"><img src="https://img.shields.io/badge/Instagran-30363D?style=flat-square&logo=Instagran&logoColor=white"/></a>
 
    	
 </p>
