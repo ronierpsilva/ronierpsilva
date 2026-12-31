@@ -12,6 +12,7 @@ Formado em Ciências Biológicas pela UFCG - CFP, com interesse em jogos e aplic
 Atualmente, estou explorando ideias para transformar essas necessidades em soluções práticas, acessíveis e simples com vibe code.
 </div>
 
+
 > **"Revolucionário é todo aquele que quer mudar o mundo e tem a coragem de começar por si mesmo"**
 > <p>Sérgio Vaz</p>
 
@@ -58,6 +59,17 @@ Atualmente, estou explorando ideias para transformar essas necessidades em solu�
 </table>
 </div>
 
+<details>
+  <summary> <b>ver +</b></summary>
+
+  <p>O que uso...</p>
+
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/deepseek-color.png" width="30">
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ffreepngimg.com%2Ficon%2Fdownload%2Fsearch%2F2972-duckduckgo.png&f=1&nofb=1&ipt=b27b0b0d14d85936ccf834771d2e0b4b85807aabc36627ea811ebe536f3e37f7&ipo=images" width="30">
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.icon-icons.com%2Ficons2%2F2552%2FPNG%2F512%2Fbrave_browser_logo_icon_153013.png&f=1&nofb=1&ipt=311ae32ec0d7f6d07e5b2d7bf1121d49ac6af2cd7609d514dd8a750656ba2f19&ipo=images" width="30">
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FC560BAQE_NQ6kL4k1hA%2Fcompany-logo_200_200%2Fcompany-logo_200_200%2F0%2F1630663751786%3Fe%3D2147483647%26v%3Dbeta%26t%3DYrBX_cprnZ7Wo25XIeA-sNTJlzN0JujXqFr1Ab1i8Lw&f=1&nofb=1&ipt=9e81eb9565275b40d0b0197765b900b2aa35d09f5a7bc4dec61ece312d91a4e3&ipo=images" width="30">
+</details>
 
 
 
