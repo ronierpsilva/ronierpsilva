@@ -77,7 +77,7 @@ Atualmente, estou explorando ideias para transformar essas necessidades em soluÃ
   
 <img src="https://github-stats-extended.vercel.app/api?username=ronierpsilva&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=transparent&locale=pt-br" height="150"/>
 
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ronierpsilva&layout=compact&langs_count=4&theme=dark_github&locale=pt-br" height="150" alt="languages graph"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Roninxll&layout=compact&langs_count=4&theme=transparent&locale=pt-br" height="170"/>
 </div>
 
 </details>
